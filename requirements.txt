@@ -1,4 +1,4 @@
-zeep==3.4.0
+zeep==5.0.0
 pytest~=4.6.5
 pytest-cov==2.8.1
 pytest-mock==1.11.2
